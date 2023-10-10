@@ -2,9 +2,27 @@
 
 ## Sprint 01
 
-### Objetivos
+### Objetivos do projeto
 
 Desenvolver um sistema de gestão de transações imobiliárias que permita a agentes, compradores e avaliadores colaborar eficazmente, garantindo a transparência e eficiência em todo o ciclo de vida de uma transação.
+
+#### Problemas a resolver
+
+* Complexidade das transações imobiliárias.
+* Dificuldade em direcionar propriedades que correspondam aos critérios dos compradores.
+* Falta de transparência nas etapas de negociação e documentação legal.
+* Necessidade de melhorar a comunicação entre todas as partes envolvidas nas transações.
+* Gerenciamento ineficiente de documentos legais e contratos.
+
+#### Objetivos de Negócio e benefícios do projeto:
+
+* Redução do tempo médio necessário para realizar uma transação imobiliária.
+* Facilitação na pesquisa e seleção de propriedades.
+* Maior transparência e segurança nas negociações e documentação legal.
+* Melhorar a comunicação entre compradores, vendedores e agentes imobiliários.
+* Simplificação do processo de gestão de documentos legais.
+* Aumento da eficiência operacional das agências imobiliárias.
+* Potencial aumento das vendas.
 
 ---
 
