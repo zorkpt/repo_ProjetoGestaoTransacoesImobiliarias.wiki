@@ -32,12 +32,18 @@ Desenvolver um sistema de gestão de transações imobiliárias que permita a ag
 
 ### Descrição de Stakeholders e Áreas Funcionais
 
-#### Stakeholders
+#### Stakeholders (Interessados)
 - **Comprador**: Procura propriedades para comprar. Interage com o sistema para enviar propostas.
 - **Vendedor**: Deseja vender sua propriedade e interage com o sistema para listar e avaliar propostas.
 - **Agente Imobiliário**: Representa a agência e é responsável por avaliar e negociar propostas.
 - **Avaliador Externo**: Faz a avaliação independente da propriedade envolvida na transação.
 
+##### Roda dos interessados
+
+A desenvolver...
+
+
+***
 
 #### Áreas Funcionais
 ##### Gestão de Utilizadores e Contas
