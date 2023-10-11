@@ -35,8 +35,8 @@ Desenvolver um sistema de gestão de transações imobiliárias que permita a ag
 #### Stakeholders (Interessados)
 - **Comprador**: Procura propriedades para comprar. Interage com o sistema para enviar propostas.
 - **Vendedor**: Deseja vender sua propriedade e interage com o sistema para listar e avaliar propostas.
-- **Agente Imobiliário**: Representa a agência e é responsável por avaliar e negociar propostas.
-- **Avaliador Externo**: Faz a avaliação independente da propriedade envolvida na transação.
+- **Agente Imobiliário**: Representa a agência e é responsável por negociar propostas.
+- **Avaliador Externo**: Faz a avaliação da propriedade envolvida na transação.
 
 ##### Roda dos interessados
 
