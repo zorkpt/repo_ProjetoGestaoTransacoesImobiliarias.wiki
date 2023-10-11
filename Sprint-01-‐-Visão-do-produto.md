@@ -35,7 +35,7 @@ Desenvolver um sistema de gestão de transações imobiliárias que permita a ag
 #### Roda dos interessados
 Para identificar os stakeholders utilizámos a técnica da roda dos interessados:
 
-![Roda dos interessados](https://raw.githubusercontent.com/hs1lva/repo_TP-AMS/master/Roda%20dos%20interessados.jpg)
+![Roda dos interessados](https://alunosipca-my.sharepoint.com/:i:/g/personal/a16368_alunos_ipca_pt/ETmDQie1O6hMpRPkbDiPFuUBFVMzGdT9JQ8CWuzz-wYKzA?e=TvJZBx)
 
 #### Descrição dos Stakeholders
 
