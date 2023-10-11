@@ -1,7 +1,5 @@
 # Projeto de Gestão de Transações Imobiliárias
 
-## Sprint 01
-
 ### Objetivos do projeto
 
 Desenvolver um sistema de gestão de transações imobiliárias que permita a agentes, compradores e avaliadores colaborar eficazmente, garantindo a transparência e eficiência em todo o ciclo de vida de uma transação.
