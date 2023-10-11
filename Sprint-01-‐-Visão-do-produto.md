@@ -32,16 +32,51 @@ Desenvolver um sistema de gestão de transações imobiliárias que permita a ag
 
 ### Descrição de Stakeholders
 
-#### Stakeholders (Interessados)
-- **Comprador**: Procura propriedades para comprar. Interage com o sistema para enviar propostas.
-- **Vendedor**: Deseja vender sua propriedade e interage com o sistema para listar e avaliar propostas.
-- **Agente Imobiliário**: Representa a agência e é responsável por negociar propostas.
-- **Avaliador Externo**: Faz a avaliação da propriedade envolvida na transação.
-
 #### Roda dos interessados
+Para identificar os stakeholders utilizámos a técnica da roda dos interessados:
 
 A desenvolver...
 
+#### Descrição dos Stakeholders
+
+##### Internos:
+
+- **Administrador**: Dono e realiza a gestão da empresa com foco na sua rentabilidade.
+- **Agente Imobiliário**: Representa a agência e é responsável por negociar propostas.
+
+##### Clientes:
+
+- **Comprador**: Procura propriedades para comprar. Interage com o sistema para enviar propostas.
+- **Vendedor**: Deseja vender sua propriedade e interage com o sistema para listar e avaliar propostas.
+
+##### Fornecedores:
+
+- **Empresas de Segurança de Dados**: Oferecem soluções de segurança de dados para proteger informações sensíveis e pessoais armazenadas no sistema.
+- **Empresas de Soluções de Software**: Empresas que fornecem software, ferramentas de desenvolvimento ou componentes de software necessários para construir e manter o sistema de gestão de transações imobiliárias.
+- **Fornecedores de Hardware**: Empresas que fornecem hardware de computação, como servidores, computadores e dispositivos de rede necessários para executar o sistema.
+- **Fornecedores de Serviços de Pagamento Online**: Empresas que fornecem soluções de pagamento online, que podem ser integradas ao sistema para facilitar o pagamento de transações.
+
+##### Competidores:
+
+- **Plataformas de Registo de Propriedades Online**
+- **Empresas de Software de Gestão Imobiliária**
+- **Plataformas de Leilões Imobiliários Online**
+- **Startups de Tecnologia Imobiliária**
+
+##### Reguladores:
+
+- **Instituto dos Registos e do Notariado (IRN)**: O IRN é responsável pelo registo de propriedades e pela gestão de escrituras e documentos legais relacionados a transações imobiliárias em Portugal. Eles regulam o processo de escritura pública, que é essencial em transações imobiliárias.
+- **Autoridade Tributária e Aduaneira**: A Autoridade Tributária é responsável pela cobrança de impostos sobre transações imobiliárias, incluindo o Imposto Municipal sobre Transmissões Onerosas de Imóveis (IMT) e o Imposto de Selo. Eles têm regulamentos específicos sobre a tributação de transações imobiliárias.
+- **Comissão do Mercado de Valores Mobiliários (CMVM)**: A CMVM regula o mercado financeiro em Portugal e algumas transações imobiliárias. Eles regulamentam a transparência e a divulgação de informações financeiras relacionadas a esses investimentos.
+- **Reguladores de Proteção de Dados**: Em conformidade com o Regulamento Geral de Proteção de Dados (RGPD) da União Europeia, reguladores de proteção de dados em Portugal, como a Comissão Nacional de Proteção de Dados (CNPD), supervisionam o tratamento de dados pessoais relacionados a transações imobiliárias.
+- **Instituições Financeiras Reguladoras**: Os reguladores que supervisionam as atividades de bancos e instituições financeiras, como o Banco de Portugal etc.., podem ser relevantes quando transações imobiliárias envolvem financiamento ou hipotecas.
+- **Entidades Locais e Câmaras Municipais**: As autoridades locais e as câmaras municipais podem impor regulamentos de planeamento urbano e construção, que são essenciais em transações imobiliárias.
+
+##### Parceiros:
+
+- **Avaliador Externo**: Faz a avaliação da propriedade envolvida na transação.
+- **Marketing e Publicidade**: Agências de marketing e publicidade que podem ajudar a promover o sistema.
+- **Parceiros Jurídicos e de Conformidade**: Advogados ou consultores jurídicos especializados em regulamentação imobiliária e conformidade com as leis, ajudando a garantir que o sistema cumpra todas as obrigações legais.
 
 ***
 
