@@ -1,19 +1,28 @@
 # Objetivos do projeto
-Criar um software que permita vender e comprar imóveis.
+Criar um programa de computador que facilite a compra e venda de imóveis.
 
 ## Problemas a resolver
 * Como funcionam as vendas e compras de imóveis?
+* Como é que as pessoas encontram imóveis para comprar?
+* Como é que as pessoas vão vender um imóvel?
 * Que documentação preciso para comprar ou vender um imóvel?
-* 
+* O que é preciso para que essa compra ou venda de um imóvel seja segura, transparente e legal?
 
 ## Objetivos de negócio e benefícios do projeto
-
+Queremos ajudar as pessoas a realizar transações imobiliárias de forma mais fácil e eficiente, economizando tempo e dinheiro.
 
 # Enquadramento
+Este projeto concentra-se em simplificar o processo de compra e venda de imóveis por meio de um software amigável.
 
 ## Diagrama de contexto do sistema
 
+(a desenvolver...)
+
 ## Descrição dos interessados ou stakeholders
 
-## Descrição das áreas/componentes funcionais
+(a definir...)
 
+## Descrição das áreas/componentes funcionais
+O software terá funcionalidades para registar imóveis, pesquisar propriedades, criar documentos e facilitar o processo de pagamento.
+
+Este software será uma ferramenta útil para quem não está familiarizado com tecnologia, tornando a compra e venda de imóveis mais acessível a todos.
