@@ -38,7 +38,7 @@ Desenvolver um sistema de gestão de transações imobiliárias que permita a ag
 - **Agente Imobiliário**: Representa a agência e é responsável por negociar propostas.
 - **Avaliador Externo**: Faz a avaliação da propriedade envolvida na transação.
 
-##### Roda dos interessados
+#### Roda dos interessados
 
 A desenvolver...
 
