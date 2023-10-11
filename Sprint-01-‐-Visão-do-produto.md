@@ -6,7 +6,7 @@ Criar um programa de computador que facilite a compra e venda de imóveis.
 * Como é que as pessoas encontram imóveis para comprar?
 * Como é que as pessoas vão vender um imóvel?
 * Que documentação preciso para comprar ou vender um imóvel?
-* O que é preciso para que essa compra ou venda de um imóvel seja segura, transparente e legal?
+* O que é preciso para que a compra ou venda de um imóvel seja segura, transparente e legal?
 
 ## Objetivos de negócio e benefícios do projeto
 Queremos ajudar as pessoas a realizar transações imobiliárias de forma mais fácil e eficiente, economizando tempo e dinheiro.
