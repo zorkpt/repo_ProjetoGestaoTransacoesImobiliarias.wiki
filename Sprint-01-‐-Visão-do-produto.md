@@ -35,7 +35,7 @@ Desenvolver um sistema de gestão de transações imobiliárias que permita a ag
 #### Roda dos interessados
 Para identificar os stakeholders utilizámos a técnica da roda dos interessados:
 
-A desenvolver...
+![Roda dos interessados](https://ibb.co/sFvkxNp)
 
 #### Descrição dos Stakeholders
 
