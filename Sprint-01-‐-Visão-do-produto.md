@@ -30,7 +30,7 @@ Desenvolver um sistema de gestão de transações imobiliárias que permita a ag
 
 ---
 
-### Descrição de Stakeholders e Áreas Funcionais
+### Descrição de Stakeholders
 
 #### Stakeholders (Interessados)
 - **Comprador**: Procura propriedades para comprar. Interage com o sistema para enviar propostas.
@@ -45,50 +45,50 @@ A desenvolver...
 
 ***
 
-#### Áreas Funcionais
-##### Gestão de Utilizadores e Contas
+### Áreas Funcionais
+#### Gestão de Utilizadores e Contas
 * Criação de novas contas de utilizador
 * Autenticação segura de utilizadores
 * Autorização de acesso com base em permissões
 * Edição e eliminação de perfis de utilizadores
 
-##### Pesquisa e Listagem de Propriedades
+#### Pesquisa e Listagem de Propriedades
 * Pesquisa de propriedades por critérios como localização, preço, tipo e características
 * Listagem de propriedades disponíveis
 * Visualização de detalhes de propriedades e fotografias
 
-##### Gestão de Transações e Contratos
+#### Gestão de Transações e Contratos
 * Criação de propostas de compra ou venda
 * Gerar contratos legais com detalhes das transações
 * Acompanhamento das etapas das transações
 * Registo e gestão de pagamentos e comissões
 
-##### Sistema de Comunicação
+#### Sistema de Comunicação
 * Mensagens internas entre utilizadores, agentes imobiliários e administradores
 * Notificações de atualizações de propriedades ou transações
 * Agendamento de visitas a propriedades
 * Suporte ao cliente através de chat ou mensagens
 
-##### Relatórios e Análises
+#### Relatórios e Análises
 * Gerar relatórios sobre transações
 * Análises de mercado e tendências imobiliárias
 * Acompanhamento do desempenho dos agentes imobiliários
 
-##### Gestão de Documentação Legal
+#### Gestão de Documentação Legal
 * Armazenamento seguro de documentos legais, como contratos e escrituras
 * Gestão de documentos necessários para transações imobiliárias
 * Garantia de conformidade com regulamentos e leis indicadas
 
-##### Gestão de Administração e Segurança
+#### Gestão de Administração e Segurança
 * Gestão de utilizadores e permissões de acesso
 * Manutenção do sistema, incluindo backups e atualizações
 * Garantia de segurança de dados e proteção da privacidade
 * Conformidade com regulamentos RGPD
 
-##### Interação com Terceiros
+#### Interação com Terceiros
 * Trocas de informações com serviços externos, como bancos e serviços de pagamento online
 
-##### Avaliação e Negociação
+#### Avaliação e Negociação
 * Avaliação externa de propostas de compra ou aluguer
 * Facilitação das negociações entre compradores e vendedores
 * Tomada de decisão sobre a aceitação ou rejeição de propostas com base na análise e margem de lucro
