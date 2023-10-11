@@ -2,6 +2,22 @@
 
 ## Descrição dos PN
 
+### Atores e Processos de Negócio
+
+#### Atores
+
+- Comprador
+- Vendedor
+- Agente Imobiliário
+- Avaliador Externo
+
+#### Processos de Negócio
+
+- Criação de Proposta
+- Avaliação da Proposta
+- Negociação
+- Conclusão de Contrato
+
 ## Diagramas BPMN dos PN
 
 ***
