@@ -26,24 +26,6 @@ Desenvolver um sistema de gestão de transações imobiliárias que permita a ag
 
 ---
 
-### Atores e Processos de Negócio
-
-#### Atores
-
-- Comprador
-- Vendedor
-- Agente Imobiliário
-- Avaliador Externo
-
-#### Processos de Negócio
-
-- Criação de Proposta
-- Avaliação da Proposta
-- Negociação
-- Conclusão de Contrato
-
----
-
 ### Diagrama de Contexto
 
 *O diagrama de contexto será inserido aqui após a sua criação no Visual Paradigm.*
