@@ -30,7 +30,7 @@ Tudo começa com o interesse de um cliente em comprar ou vender um imóvel. O cl
 (a desenvolver...)
 
 ## Descrição dos interessados ou stakeholders
-* Clientes (compradores ou vendedores de casas).
+* Clientes (compradores ou vendedores de imóveis).
 * Administradores da empresa.
 * Advogados especializados em transações imobiliárias.
 * Instituições financeiras, como bancos.
