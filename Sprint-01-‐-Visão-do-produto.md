@@ -12,7 +12,7 @@ Criar uma solução que facilite a compra e venda de casas, tornando o processo 
 Queremos ajudar as pessoas a realizar transações imobiliárias de forma mais fácil e eficiente, economizando tempo e dinheiro.
 
 # Enquadramento
-Este projeto concentra-se em simplificar o processo de compra e venda de imóveis por meio de um software amigável.
+Este projeto concentra-se em melhorar a forma como as pessoas compram e vendem casas. O objetivo principal é simplificar e tornar mais acessível o processo de transações imobiliárias.
 
 ## Diagrama de contexto do sistema
 
