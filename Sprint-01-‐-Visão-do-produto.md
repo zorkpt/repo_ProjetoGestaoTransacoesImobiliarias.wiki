@@ -15,7 +15,7 @@ Este projeto concentra-se em melhorar a forma como as pessoas compram e vendem c
 * Promover a transparência e a segurança nas transações imobiliárias.
 * Maximizar o lucro da empresa.
 
-## Benefícios do Projeto:
+## Benefícios do projeto:
 Ao alcançar os objetivos de negócio, o projeto trará os seguintes benefícios:
 * Maior acessibilidade ao mercado imobiliário.
 * Redução do tempo e dos custos envolvidos nas transações imobiliárias, tornando o processo mais económico e eficiente.
