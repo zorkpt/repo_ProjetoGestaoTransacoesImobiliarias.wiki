@@ -27,7 +27,7 @@ Tudo começa com o interesse de um cliente em comprar ou vender um imóvel. O cl
 
 ## Diagrama de contexto do sistema
 
-(a desenvolver...)
+![Diagrama de contexto] (https://github.com/zorkpt/repo_TP-AMS/blob/main/img/Diagrama%20de%20contexto.png)
 
 ## Descrição dos interessados ou stakeholders
 * Clientes (compradores ou vendedores de imóveis).
