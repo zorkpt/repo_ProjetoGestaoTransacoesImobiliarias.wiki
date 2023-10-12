@@ -20,7 +20,11 @@ Este projeto concentra-se em simplificar o processo de compra e venda de imóvei
 
 ## Descrição dos interessados ou stakeholders
 
-(a definir...)
+* Compradores e vendedores de casas.
+* Advogados especializados em transações imobiliárias.
+* Instituições financeiras, como bancos.
+* Agentes imobiliários.
+* Avaliadores de imóveis.
 
 ## Descrição das áreas/componentes funcionais
 O software terá funcionalidades para registar imóveis, pesquisar propriedades, criar documentos e facilitar o processo de pagamento.
