@@ -1,7 +1,5 @@
 # Objetivos do projeto
-Tudo começa com o interesse de um cliente em comprar ou vender um imóvel. O cliente procura-nos para tentar realizar a compra ou venda de uma propriedade, e se tudo correr bem, tratamos de todos os procedimentos necessários para fechar o negócio.
-Para atrair mais clientes e aumentar as oportunidades de compra e venda de imóveis, promovemos as propriedades que estão disponíveis por meio de publicidade. O nosso objetivo é ampliar o nosso alcance e angariar mais clientes.
-Essencialmente, o negócio da imobiliária desempenha um papel fundamental na facilitação da compra e venda de imóveis.
+Este projeto concentra-se em melhorar a forma como as pessoas compram e vendem casas. O objetivo principal é simplificar e tornar mais acessível o processo de transações imobiliárias.
 
 ## Problemas a resolver
 * Como funcionam as vendas e compras de imóveis?
@@ -12,28 +10,26 @@ Essencialmente, o negócio da imobiliária desempenha um papel fundamental na fa
 * Qual é a duração de todas as partes que geram o processo de transação de um imóvel?
 
 ## Objetivos de negócio
-
 * Facilitar o processo de compra e venda de propriedades de forma acessível e simplificada.
 * Tornar as transações imobiliárias mais eficientes e menos dispendiosas para as partes envolvidas.
 * Promover a transparência e a segurança nas transações imobiliárias.
 * Maximizar o lucro da empresa.
 
 ## Benefícios do Projeto:
-
 Ao alcançar os objetivos de negócio, o projeto trará os seguintes benefícios:
 * Maior acessibilidade ao mercado imobiliário.
 * Redução do tempo e dos custos envolvidos nas transações imobiliárias, tornando o processo mais económico e eficiente.
 * Garantia de que as transações sejam feitas de acordo com as leis e regulamentos, proporcionando segurança jurídica.
 
 # Enquadramento
-Este projeto concentra-se em melhorar a forma como as pessoas compram e vendem casas. O objetivo principal é simplificar e tornar mais acessível o processo de transações imobiliárias.
+Tudo começa com o interesse de um cliente em comprar ou vender um imóvel. O cliente procura-nos para tentar realizar a compra ou venda de uma propriedade, e se tudo correr bem, tratamos de todos os procedimentos necessários para fechar o negócio. Para atrair mais clientes e aumentar as oportunidades de compra e venda de imóveis, promovemos as propriedades que estão disponíveis por meio de publicidade. O nosso objetivo é ampliar o nosso alcance e angariar mais clientes. Essencialmente, o negócio da imobiliária desempenha um papel fundamental na facilitação da compra e venda de imóveis.
+
 
 ## Diagrama de contexto do sistema
 
 (a desenvolver...)
 
 ## Descrição dos interessados ou stakeholders
-
 * Compradores e vendedores de casas.
 * Advogados especializados em transações imobiliárias.
 * Instituições financeiras, como bancos.
