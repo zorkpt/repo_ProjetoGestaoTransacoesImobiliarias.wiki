@@ -9,6 +9,7 @@ Essencialmente, o negócio da imobiliária desempenha um papel fundamental na fa
 * Como é que as pessoas vão vender um imóvel?
 * Que documentação preciso para comprar ou vender um imóvel?
 * O que é preciso para que a compra ou venda de um imóvel seja segura, transparente e legal?
+* Qual é a duração de todas as partes que geram o processo de transação de um imóvel?
 
 ## Objetivos de negócio
 
