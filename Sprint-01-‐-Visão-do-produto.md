@@ -1,5 +1,5 @@
 # Objetivos do projeto
-Criar um programa de computador que facilite a compra e venda de imóveis.
+Criar uma solução que facilite a compra e venda de casas, tornando o processo mais simples e acessível para as pessoas.
 
 ## Problemas a resolver
 * Como funcionam as vendas e compras de imóveis?
