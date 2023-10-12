@@ -37,6 +37,8 @@ Este projeto concentra-se em melhorar a forma como as pessoas compram e vendem c
 * Avaliadores de imóveis.
 
 ## Descrição das áreas/componentes funcionais
-O software terá funcionalidades para registar imóveis, pesquisar propriedades, criar documentos e facilitar o processo de pagamento.
-
-Este software será uma ferramenta útil para quem não está familiarizado com tecnologia, tornando a compra e venda de imóveis mais acessível a todos.
+* Registo de Imóveis: Esta funcionalidade permite que as pessoas que desejam vender uma casa criem anúncios para tornar a propriedade visível a potenciais compradores.
+* Pesquisa de Imóveis: Os compradores podem procurar imóveis com base em critérios como localização, preço e outras características desejadas.
+* Gestão de Documentação: Ajuda na organização e no armazenamento dos documentos necessários para efetuar transações imobiliárias, como contratos e certificados.
+* Facilitação de Pagamentos: Para garantir a segurança das transações financeiras, esta funcionalidade ajuda as partes envolvidas a realizar pagamentos de forma conveniente.
+* Comunicação Eficaz: Possibilita a comunicação entre compradores, vendedores e outros intervenientes, facilitando a negociação e a partilha de informações importantes.
