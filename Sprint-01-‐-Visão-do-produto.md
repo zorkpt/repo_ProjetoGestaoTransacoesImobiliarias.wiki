@@ -1,5 +1,7 @@
 # Objetivos do projeto
-Criar uma solução que facilite a compra e venda de casas, tornando o processo mais simples e acessível para as pessoas.
+Tudo começa com o interesse de um cliente em comprar ou vender um imóvel. O cliente procura-nos para tentar realizar a compra ou venda de uma propriedade, e se tudo correr bem, tratamos de todos os procedimentos necessários para fechar o negócio.
+Para atrair mais clientes e aumentar as oportunidades de compra e venda de imóveis, promovemos as propriedades que estão disponíveis por meio de publicidade. O nosso objetivo é ampliar o nosso alcance e angariar mais clientes.
+Essencialmente, o negócio da imobiliária desempenha um papel fundamental na facilitação da compra e venda de imóveis.
 
 ## Problemas a resolver
 * Como funcionam as vendas e compras de imóveis?
