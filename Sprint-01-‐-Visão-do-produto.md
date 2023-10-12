@@ -16,6 +16,7 @@ Essencialmente, o negócio da imobiliária desempenha um papel fundamental na fa
 * Facilitar o processo de compra e venda de propriedades de forma acessível e simplificada.
 * Tornar as transações imobiliárias mais eficientes e menos dispendiosas para as partes envolvidas.
 * Promover a transparência e a segurança nas transações imobiliárias.
+* Maximizar o lucro da empresa.
 
 ## Benefícios do Projeto:
 
