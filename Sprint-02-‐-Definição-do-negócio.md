@@ -60,11 +60,14 @@ Assegurar que todas as transações sejam documentadas adequadamente, seguindo a
 * Comprador: A pessoa (cliente) ou entidade interessada em comprar um imóvel. 
 * Agente Imobiliário: Os agentes ajudam a registar imóveis, agendar visitas e negociar transações.
 * Avaliador Imobiliário: Um profissional externo que avalia imóveis e produz relatórios de avaliação.
+* Gestor de Área: É um profissional responsável por supervisionar e coordenar as atividades das equipas de agentes imobiliários numa região geográfica específica.
+* Administrador: É um representante da empresa com privilégios especiais, responsável pela gestão e monitorização dos aspetos financeiros da empresa imobiliária, incluindo o acompanhamento de receitas, despesas e lucros.
 
 ## Entidades:
 
-* Imóvel: Representa uma propriedade específica disponível. Possui atributos como tipo de imóvel, localização, preço e informações detalhadas.
 * Vendedor: Representa os clientes que desejam registar os seus imóveis. Possui informações de contacto e detalhes sobre os imóveis.
 * Comprador: Representa os clientes interessados em adquirir um imóvel. Pode incluir critérios de pesquisa e informações de contacto.
 * Agente Imobiliário: Representa os agentes envolvidos no processo. Contém informações sobre agentes e os imóveis que estão a gerir.
 * Avaliador Imobiliário: Representa os avaliadores externos que realizam avaliações de imóveis. Os relatórios de avaliação são vinculados a esta entidade.
+* Gestor de Área: Representa os gestores de área que supervisionam as equipas de agentes imobiliários e criam relatórios de desempenho locais.
+* Administrador: Representa os administradores da empresa que têm funções gestão do lucro da empresa.
