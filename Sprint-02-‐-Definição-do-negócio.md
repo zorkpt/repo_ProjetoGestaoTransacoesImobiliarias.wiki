@@ -56,7 +56,7 @@ Assegurar que todas as transações sejam documentadas adequadamente, seguindo a
 
 ## Conceitos e Termos:
 * Imóvel: Refere-se a uma propriedade, como uma casa, apartamento ou terreno, que está disponível para compra ou venda.
-* Transações: Refere-se a pagamento realizado através da compra ou venda de um imóvel.
+* Transações: Refere-se a um pagamento realizado através da compra ou venda de um imóvel.
 
 ## Entidades:
 
