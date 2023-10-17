@@ -10,27 +10,27 @@
 
 ### Processo de Compra de Imóveis:
 * Descrição: Este é o processo central da empresa, no qual os compradores interessados em adquirir imóveis pesquisam as opções disponíveis e procedem com a compra.
-* Fluxo: Compradores exploram os imóveis listados no portal, selecionam os que atendem aos seus critérios, entram em contato com agentes imobiliários para agendar visitas, negociam preços e termos com vendedores, e finalizam a compra.
+* Fluxo: Compradores exploram os imóveis registados, selecionam os que correspondem aos seus critérios, entram em contato com agentes imobiliários para agendar visitas. Os avaliadores externos auxiliam os agentes imobiliários no processo de custo do imóvel e na transação do mesmo.
 * Objetivo: Facilitar a aquisição de imóveis por parte dos compradores, tornando o processo o mais transparente e eficiente possível.
 
 ### Processo de Venda de Imóveis:
-* Descrição: Este processo central da empresa envolve os vendedores que desejam listar seus imóveis para venda, tornando-os visíveis para compradores em potencial.
-* Fluxo: Vendedores entram em contato com agentes imobiliários, que ajudam a listar os imóveis no portal imobiliário. Os agentes auxiliam na negociação com compradores e no fechamento da venda.
+* Descrição: Este processo central da empresa envolve os vendedores que desejam registar os seus imóveis para venda, tornando-os visíveis para possíveis compradores.
+* Fluxo: Vendedores entram em contato com os agentes imobiliários, que ajudam a registar os imóveis. Os agentes auxiliam na negociação com compradores e no fecho da venda.
 * Objetivo: Facilitar a venda de imóveis, proporcionando aos vendedores o apoio necessário e tornando os imóveis disponíveis no mercado.
 
 ### Processo de Avaliação de Imóveis:
-* Descrição: Este processo trata da avaliação dos imóveis por avaliadores externos para determinar seu valor de mercado.
-* Fluxo: Avaliadores externos visitam os imóveis, realizam análises e geram relatórios detalhados, que são usados para definir preços de venda apropriados.
+* Descrição: Este processo trata da avaliação dos imóveis por avaliadores externos para determinar o seu valor de mercado.
+* Fluxo: Avaliadores externos recebem informação dos agentes imobiliários acerca do imóvel em questão, realizam análises e geram relatórios detalhados, que são usados para definir preços de venda apropriados.
 * Objetivo: Garantir que os imóveis sejam precificados de maneira justa e competitiva no mercado.
 
 ### Processo de Agendamento de Visitas aos Imóveis:
-* Descrição: Esse processo permite que os compradores agendem visitas presenciais aos imóveis de seu interesse.
-* Fluxo: Compradores interessados em um imóvel entram em contato com agentes imobiliários para agendar visitas. Os agentes coordenam as visitas e acompanham os compradores.
+* Descrição: Esse processo permite que os compradores agendem visitas presenciais aos imóveis que têm interesse.
+* Fluxo: Compradores interessados num imóvel entram em contacto com agentes imobiliários para agendar visitas. Os agentes coordenam as visitas e acompanham os compradores.
 * Objetivo: Facilitar a visualização dos imóveis, ajudando os compradores a tomar decisões informadas.
 
 ### Processo de Gestão de Documentação:
 * Descrição: Esse processo envolve a organização, armazenamento e gestão de documentos necessários para transações imobiliárias, como contratos, relatórios de avaliação e certificados.
-* Fluxo: Documentos relevantes são coletados, armazenados e gerenciados de maneira segura, permitindo acesso e compartilhamento quando necessário durante o processo de compra e venda.
+* Fluxo: Documentos relevantes são coletados, armazenados e gerenciados de maneira segura, permitindo acesso quando necessário durante o processo de compra e venda do imóvel.
 * Objetivo: Assegurar que todas as transações sejam documentadas adequadamente, seguindo as regulamentações e requisitos legais.
 
 ## Modelação do diagramas BPMN do PN principal:
