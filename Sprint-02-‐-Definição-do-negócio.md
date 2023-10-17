@@ -1,6 +1,6 @@
 # Processos de negócios (PN)
 
-1. Registo e Pesquisa de Imóveis
+1. Registo e Pesquisa de Imóveis (Processo principal)
 
 ## Descrição dos PN:
 
