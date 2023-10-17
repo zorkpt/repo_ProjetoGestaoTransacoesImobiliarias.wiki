@@ -1,6 +1,8 @@
 # Processos de negócios (PN)
 
-1. Registo e Pesquisa de Imóveis (Processo principal)
+1. Compra de Imóveis (Processo core da empresa)
+2. Venda de Imóveis (Processo core da empresa)
+3. Avaliação de Imóveis (Processo core da empresa)
 
 ## Descrição dos PN:
 
