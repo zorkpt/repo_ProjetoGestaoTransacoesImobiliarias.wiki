@@ -48,7 +48,7 @@ Documentos relevantes são coletados, armazenados e gerenciados de maneira segur
 #### Objetivo: 
 Assegurar que todas as transações sejam documentadas adequadamente, seguindo as regulamentações e requisitos legais.
 
-## Modelação do diagramas BPMN dos PN's principais:
+## Modelação do diagrama BPMN dos PN's principais:
 
 #  Modelo de domínio
 
