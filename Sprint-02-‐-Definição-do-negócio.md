@@ -9,9 +9,12 @@
 ## Descrição dos PN:
 
 ### Processo de Compra de Imóveis:
-* Descrição: Este é o processo central da empresa, no qual os compradores interessados em adquirir imóveis pesquisam as opções disponíveis e procedem com a compra.
-* Fluxo: Compradores exploram os imóveis registados, selecionam os que correspondem aos seus critérios, entram em contato com agentes imobiliários para agendar visitas. Os avaliadores externos auxiliam os agentes imobiliários no processo de custo do imóvel e na transação do mesmo.
-* Objetivo: Facilitar a aquisição de imóveis por parte dos compradores, tornando o processo o mais transparente e eficiente possível.
+#### Descrição: 
+Este é o processo central da empresa, no qual os compradores interessados em adquirir imóveis pesquisam as opções disponíveis e procedem com a compra.
+#### Fluxo: 
+Compradores exploram os imóveis registados, selecionam os que correspondem aos seus critérios, entram em contato com agentes imobiliários para agendar visitas. Os avaliadores externos auxiliam os agentes imobiliários no processo de custo do imóvel e na transação do mesmo.
+#### Objetivo: 
+Facilitar a aquisição de imóveis por parte dos compradores, tornando o processo o mais transparente e eficiente possível.
 
 ### Processo de Venda de Imóveis:
 * Descrição: Este processo central da empresa envolve os vendedores que desejam registar os seus imóveis para venda, tornando-os visíveis para possíveis compradores.
