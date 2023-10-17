@@ -56,12 +56,7 @@ Assegurar que todas as transações sejam documentadas adequadamente, seguindo a
 
 ## Conceitos e Termos:
 * Imóvel: Refere-se a uma propriedade, como uma casa, apartamento ou terreno, que está disponível para compra ou venda.
-* Vendedor: A pessoa (cliente) ou entidade que deseja vender um imóvel.
-* Comprador: A pessoa (cliente) ou entidade interessada em comprar um imóvel. 
-* Agente Imobiliário: Os agentes ajudam a registar imóveis, agendar visitas e negociar transações.
-* Avaliador Imobiliário: Um profissional externo que avalia imóveis e produz relatórios de avaliação.
-* Gestor de Área: É um profissional responsável por supervisionar e coordenar as atividades das equipas de agentes imobiliários numa região geográfica específica.
-* Administrador: É um representante da empresa com privilégios especiais, responsável pela gestão e monitorização dos aspetos financeiros da empresa imobiliária, incluindo o acompanhamento de receitas, despesas e lucros.
+* Transações: Refere-se a pagamento realizado através da compra ou venda de um imóvel.
 
 ## Entidades:
 
@@ -70,4 +65,4 @@ Assegurar que todas as transações sejam documentadas adequadamente, seguindo a
 * Agente Imobiliário: Representa os agentes envolvidos no processo. Contém informações sobre agentes e os imóveis que estão a gerir.
 * Avaliador Imobiliário: Representa os avaliadores externos que realizam avaliações de imóveis. Os relatórios de avaliação são vinculados a esta entidade.
 * Gestor de Área: Representa os gestores de área que supervisionam as equipas de agentes imobiliários e criam relatórios de desempenho locais.
-* Administrador: Representa os administradores da empresa que têm funções gestão do lucro da empresa.
+* Administrador: Representa os administradores da empresa responsáveis pela gestão e monitorização dos aspetos financeiros da empresa imobiliária, incluindo o acompanhamento de receitas, despesas e lucros.
