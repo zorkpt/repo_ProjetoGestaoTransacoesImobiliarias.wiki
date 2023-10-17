@@ -3,6 +3,8 @@
 1. Compra de Imóveis (Processo core da empresa)
 2. Venda de Imóveis (Processo core da empresa)
 3. Avaliação de Imóveis (Processo core da empresa)
+4. Agendamento de visitas aos Imóveis (Processo core da empresa)
+5. Gestão de Documentação
 
 ## Descrição dos PN:
 
