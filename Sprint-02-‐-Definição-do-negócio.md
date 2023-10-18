@@ -56,9 +56,9 @@ Assegurar que todas as transações sejam documentadas adequadamente, seguindo a
 
 #  Modelo de domínio
 
-## Diagrama de classes UML:
+## Diagrama de classes de domínio:
 
-![Diagrama de Classes](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/DiagramadeClassesInicial.png)
+![Diagrama de Classes de Domínio](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/DiagramadeClassesInicial.png)
 
 ## Conceitos e Termos:
 * Imóvel: Refere-se a uma propriedade, como uma casa, apartamento ou terreno, que está disponível para compra ou venda.
