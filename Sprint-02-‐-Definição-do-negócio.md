@@ -50,9 +50,15 @@ Assegurar que todas as transações sejam documentadas adequadamente, seguindo a
 
 ## Modelação do diagrama BPMN dos PN's principais:
 
+![Diagrama BPMN Processo de venda de imóveis](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Business%20Process%20Diagram1.png)
+
+![Diagrama BPMN Processo de compra de imóveis](xxxxxxxxx)
+
 #  Modelo de domínio
 
 ## Diagrama de classes UML:
+
+![Diagrama de Classes](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/DiagramadeClassesInicial.png)
 
 ## Conceitos e Termos:
 * Imóvel: Refere-se a uma propriedade, como uma casa, apartamento ou terreno, que está disponível para compra ou venda.
@@ -60,9 +66,17 @@ Assegurar que todas as transações sejam documentadas adequadamente, seguindo a
 
 ## Entidades:
 
-* Vendedor: Representa os clientes que desejam registar os seus imóveis. Possui informações de contacto e detalhes sobre os imóveis.
-* Comprador: Representa os clientes interessados em adquirir um imóvel. Pode incluir critérios de pesquisa e informações de contacto.
-* Agente Imobiliário: Representa os agentes envolvidos no processo. Contém informações sobre agentes e os imóveis que estão a gerir.
-* Avaliador Imobiliário: Representa os avaliadores externos que realizam avaliações de imóveis. Os relatórios de avaliação são vinculados a esta entidade.
-* Gestor de Área: Representa os gestores de área que supervisionam as equipas de agentes imobiliários e criam relatórios de desempenho locais.
-* Administrador: Representa os administradores da empresa responsáveis pela gestão e monitorização dos aspetos financeiros da empresa imobiliária, incluindo o acompanhamento de receitas, despesas e lucros.
+* Administrador: Um administrador é um utilizador com privilégios especiais que lida com a gestão financeira da empresa imobiliária. Monitorizam as finanças e o lucro da empresa.
+* Gestor de Área: Um gestor de área é um profissional responsável por supervisionar e coordenar as atividades das equipas de agentes imobiliários numa região geográfica específica.
+* Agente Imobiliário: Um agente imobiliário é um profissional que atua como intermediário entre vendedores e compradores. Eles ajudam na venda de imóveis e na negociação de transações.
+* Avaliador Externo: Um avaliador externo é um profissional que avalia imóveis para determinar seu valor de mercado. Eles geram relatórios de avaliação.
+* Cliente: Um cliente é uma pessoa ou entidade que procura comprar ou vender um imóvel. Eles podem ser compradores ou vendedores.
+* Comprador: Um comprador é um cliente interessado em adquirir um imóvel.
+* Vendedor: Um vendedor é um cliente que deseja registar um imóvel para posteriormente ser comprado.
+* Imóvel: Um imóvel é uma propriedade disponível para compra ou venda. Ele pode ser do tipo "Moradia," "Apartamento" ou "Terreno."
+* Moradia: Uma moradia é um tipo específico de imóvel que se refere a casas unifamiliares.
+* Apartamento: Um apartamento é um tipo específico de imóvel que consiste em unidades habitacionais dentro de edifícios multifamiliares.
+* Terreno: Um terreno é um tipo específico de imóvel que se refere a propriedades de terra vazia.
+* Cidade: Uma cidade é uma área urbana onde os imóveis estão localizados.
+* Freguesia: Uma freguesia é uma subdivisão administrativa menor dentro de uma cidade.
+* Rua: Uma rua é um local específico onde um imóvel está situado.
