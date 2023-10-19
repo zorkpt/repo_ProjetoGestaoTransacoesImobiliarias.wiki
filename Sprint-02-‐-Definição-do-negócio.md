@@ -80,3 +80,4 @@ Assegurar que todas as transações sejam documentadas adequadamente, seguindo a
 * Cidade: Uma cidade é uma área urbana onde os imóveis estão localizados.
 * Freguesia: Uma freguesia é uma subdivisão administrativa menor dentro de uma cidade.
 * Rua: Uma rua é um local específico onde um imóvel está situado.
+* Transação: Representa uma transação imobiliária específica, que pode ser a compra ou venda de um imóvel. Ela regista informações essenciais relacionadas à transação.
