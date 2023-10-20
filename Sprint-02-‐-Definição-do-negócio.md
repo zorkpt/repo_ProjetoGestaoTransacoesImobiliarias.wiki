@@ -50,9 +50,9 @@ Assegurar que todas as transações sejam documentadas adequadamente, seguindo a
 
 ## Modelação do diagrama BPMN dos PN's principais:
 
-![Diagrama BPMN Processo de venda de imóveis](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Business%20Process%20Diagram1.png)
+![Diagrama BPMN Processo de venda de imóveis](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/AMS_Venda.png)
 
-![Diagrama BPMN Processo de compra de imóveis](xxxxxxxxx)
+![Diagrama BPMN Processo de compra de imóveis](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/AMS_Compra.png)
 
 #  Modelo de domínio
 
