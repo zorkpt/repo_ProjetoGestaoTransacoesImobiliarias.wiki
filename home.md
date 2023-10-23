@@ -1,3 +1,3 @@
 # Projeto de Gestão de Transações Imobiliárias
 
-![Banner](https://github.com/zorkpt/repo_TP-AMS/blob/main/img/Banner.png)
+![Banner](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Logotipo_Casa_Ideal-removebg-preview.png)
