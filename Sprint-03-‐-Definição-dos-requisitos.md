@@ -1,7 +1,7 @@
 # Modelo de casos de uso (CdU):
 
-
 <a name="_toc149676413"></a>**Figura 5 - Diagrama de casos de uso**
+![Diagrama de casos de uso](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Use%20Case%20Diagram1.png)
 
 <a name="_toc149676414"></a>**Tabela 1 - Lista de casos de uso**
 
