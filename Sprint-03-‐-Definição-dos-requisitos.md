@@ -1,5 +1,5 @@
-## <a name="_toc149676405"></a>**Modelo de casos de uso (CdU):**
-![](Aspose.Words.f823f41c-b521-4aa9-985d-18f11f32a75d.001.png)
+## Modelo de casos de uso (CdU):
+
 
 <a name="_toc149676413"></a>**Figura 5 - Diagrama de casos de uso**
 
@@ -11,7 +11,6 @@
 |**UC02**|Criar relatórios de desempenho de vendas de imóveis por equipas de agentes imobiliários|Permite ao gestor de área criar relatórios de desempenho das vendas realizadas por diferentes equipas de agentes imobiliários|
 |**UC03**|Validar avaliações e reavaliações dos imóveis|O gestor de área pode validar as avaliações e reavaliações feitas para os imóveis|
 |**UC04**|Avaliar contraproposta do cliente|O gestor de área pode avaliar a contraproposta feita por um cliente durante uma negociação imobiliária|
-|**Nº caso de uso**|**Nome caso de uso**|**Descrição caso de uso**|
 |**UC05**|Registar contraproposta do cliente|Permite ao agente imobiliário registar uma contraproposta de negociação de um imóvel despoletada pelo cliente|
 |**UC06**|Agendar visitas aos imóveis com o cliente|O agente imobiliário pode agendar visitas a imóveis com o cliente|
 |**UC07**|Registar imóveis|O agente imobiliário tem a capacidade de registar novos imóveis no sistema|
@@ -35,9 +34,6 @@
 |**RN05**|Pagamentos Seguros|Todas as transações financeiras devem ser processadas através de um gateway de pagamento seguro|Restrições legais e políticas organizacionais|
 |**RN06**|Comissões e Taxas|As comissões e taxas aplicáveis devem ser claramente comunicadas a todas as partes antes da conclusão da transação|Políticas organizacionais|
 |**RN07**|Relatórios Financeiros|Os relatórios financeiros só podem ser gerados e acedidos por administradores|Políticas organizacionais|
-
-|**Nº da RN**|**Nome da RN**|**Descrição da RN**|**Origem da RN**|
-| :- | :- | :- | :- |
 |**RN08**|Negociação de Preço|Qualquer negociação de preço ou contraproposta deve ser validada pelo gestor de área|Procedimentos operacionais|
 |**RN09**|Publicidade e Promoção|A publicidade de imóveis disponíveis deve seguir as diretrizes de marketing da empresa e as leis de publicidade|Restrições legais e políticas organizacionais|
 |**RN10**|Prazos de Resposta|Agentes imobiliários devem responder aos clientes dentro de um prazo definido (por exemplo, 24 horas)|Procedimentos operacionais|
@@ -46,11 +42,6 @@
 |**RN13**|Conformidade Fiscal|Todas as transações devem ser reportadas às autoridades fiscais conforme as leis locais e nacionais|Restrições legais|
 |**RN14**|Avaliações de Clientes|Os clientes podem avaliar agentes imobiliários com base no serviço prestado, mas todas as avaliações devem ser moderadas antes de serem publicadas|Políticas organizacionais|
 |**RN15**|Limites de Preço|O sistema deve permitir a definição de um intervalo de preço mínimo e máximo para a pesquisa de imóveis|Procedimentos operacionais|
-
-**
-
-|**Nº da RN**|**Nome da RN**|**Descrição da RN**|**Origem da RN**|
-| :- | :- | :- | :- |
 |**RN16**|Verificação de Identidade|A identidade de todos os clientes deve ser verificada usando documentação apropriada antes de qualquer transação|Restrições legais|
 |**RN17**|Condições de Cancelamento|As condições sob as quais uma transação pode ser cancelada devem ser claramente definidas e comunicadas a todas as partes|Políticas organizacionais|
 |**RN18**|Acesso a Relatórios|Apenas administradores e gestores de área têm acesso a relatórios financeiros e de desempenho|Políticas organizacionais|
@@ -60,11 +51,6 @@
 |**RN22**|Verificação de Crédito para Compradores|Antes de concluir uma venda, o crédito do comprador deve ser verificado.|Restrições legais e políticas organizacionais|
 |**RN23**|Comissões para Agentes Imobiliários|As comissões para agentes imobiliários são calculadas com base numa percentagem fixa do valor de venda do imóvel|Políticas organizacionais|
 |**RN24**|Publicidade de Imóveis|Os imóveis que estão há mais tempo no sistema sem venda devem ser mais frequentemente promovidos em campanhas publicitárias|Políticas organizacionais|
-**
-
-
-|<a name="_hlk149660171"></a>**Nº da RN**|**Nome da RN**|**Descrição da RN**|**Origem da RN**|
-| :- | :- | :- | :- |
 |**RN25**|Prioridade de Atendimento|Clientes que já realizaram transações bem-sucedidas anteriormente têm prioridade|Políticas organizacionais|
 |**RN26**|Confidencialidade de Dados|Todos os dados pessoais dos clientes devem ser armazenados de forma segura e em conformidade com as leis de proteção de dados|Restrições legais|
 |**RN27**|Avaliação de Desempenho dos Agentes|O desempenho dos agentes imobiliários deve ser avaliado semestralmente com base em métricas como número de vendas concluídas, satisfação do cliente, etc.|Políticas organizacionais|
@@ -86,11 +72,6 @@
 |**RNF07**|Acessibilidade|O sistema deve ser acessível e seguir as diretrizes para acessibilidade na web|Usabilidade|
 |**RNF08**|Logs de Auditoria|Todas as ações críticas realizadas no sistema devem ser registadas em logs de auditoria|Segurança|
 |**RNF09**|Interface Responsiva|O sistema deve ser responsivo e adaptar-se a diferentes tamanhos de ecrãs, incluindo dispositivos móveis|Usabilidade|
-**
-
-
-|**Nº do RNF**|**Nome do RNF**|**Descrição do RNF**|**Categoria do RNF**|
-| :- | :- | :- | :- |
 |**RNF10**|Integração com APIs de Pagamento|O sistema deve ser capaz de integrar-se com APIs de pagamento como PayPal, Cripto, etc.|Integração|
 |**RNF11**|Documentação Técnica|Deve haver documentação técnica completa para facilitar a manutenção e futuras atualizações do sistema.|Manutenção|
 |**RNF12**|Testes Automatizados|O sistema deve ter uma cobertura de testes automatizados de pelo menos 80%|Qualidade|
