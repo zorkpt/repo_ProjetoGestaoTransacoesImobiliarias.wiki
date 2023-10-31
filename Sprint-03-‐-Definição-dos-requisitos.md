@@ -1,4 +1,4 @@
-## Modelo de casos de uso (CdU):
+# Modelo de casos de uso (CdU):
 
 
 <a name="_toc149676413"></a>**Figura 5 - Diagrama de casos de uso**
@@ -22,7 +22,7 @@
 |**UC13**|Propor compra|O cliente pode propor a compra de um imóvel|
 
 
-## <a name="_toc149676406"></a>**Regras de negócio:**
+# Regras de negócio:
 <a name="_toc149676415"></a>**Tabela 2 - Lista de regras de negócio**
 
 |**Nº da RN**|**Nome da RN**|**Descrição da RN**|**Origem da RN**|
@@ -58,7 +58,7 @@
 |**RN29**|Condições para Devolução de Pagamentos|As condições sob as quais os pagamentos podem ser devolvidos ou cancelados devem ser claramente definidas.|Políticas organizacionais|
 
 
-## <a name="_toc149676407"></a>**Requisitos não funcionais – técnicos:**
+# Requisitos não funcionais – técnicos:
 <a name="_toc149676416"></a>**Tabela 3 - Lista de requisitos não funcionais**
 
 |**Nº do RNF**|**Nome do RNF**|**Descrição do RNF**|**Categoria do RNF**|
@@ -81,7 +81,7 @@
 |**RNF16**|Recuperação de Falhas|O sistema deve ter um plano de recuperação de falhas para restaurar funcionalidades em caso de falha crítica|Segurança|
 
 
-## <a name="_toc149676408"></a>**Pressupostos e restrições:**
+# Pressupostos e restrições:
 <a name="_toc149676417"></a>**Tabela 4 - Lista de pressupostos e restrições**
 
 |**Nº do PC**|**Nome do PC**|**Descrição do PC**|
