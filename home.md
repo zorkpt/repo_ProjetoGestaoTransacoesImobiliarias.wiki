@@ -15,7 +15,7 @@ PEDRO SILVA - A26342
 
 Dezembro de 2023
 
-![C:\Users\PT\AppData\Local\Microsoft\Windows\INetCache\Content.Word\EST Logo_rgb_Lnd_OnWht.png](Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.001.png)
+![https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.001.png](Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.001.png)
 
 II
 
