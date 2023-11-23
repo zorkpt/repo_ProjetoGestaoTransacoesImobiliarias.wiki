@@ -133,7 +133,7 @@ Ao alcançar os objetivos de negócio, o projeto trará os seguintes benefícios
 ## <a name="_toc151487550"></a>**Enquadramento:**
 Tudo começa com o interesse de um cliente em comprar ou vender um imóvel. O cliente procura-nos para tentar realizar a compra ou venda de uma propriedade, e se tudo correr bem, tratamos de todos os procedimentos necessários para fechar o negócio. Para atrair mais clientes e aumentar as oportunidades de compra e venda de imóveis, promovemos as propriedades que estão disponíveis por meio de publicidade. O nosso objetivo é ampliar o nosso alcance e angariar mais clientes. Essencialmente, o negócio da imobiliária desempenha um papel fundamental na facilitação da compra e venda de imóveis.
 ### <a name="_toc151487551"></a>**Diagrama de contexto do sistema:**
-![](Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.002.png)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.002.png)
 
 <a name="_toc151487572"></a>**Figura 1 - Diagrama de contexto do sistema**
 ### <a name="_toc151487552"></a>**Descrição dos interessados ou stakeholders:**
