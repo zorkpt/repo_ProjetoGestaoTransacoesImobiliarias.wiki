@@ -1,4 +1,3 @@
-a16368, a26339 e a26342
 # <a name="_toc151487567"></a>**Sprint 04 - Planeamento inicial do projeto**
 ## <a name="_toc151487568"></a>**Arquitetura Técnica:**
 1. **Servidores**:
