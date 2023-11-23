@@ -4,15 +4,14 @@
 
 RELATÓRIO DO TRABALHO DA DISCIPLINA DE ANÁLISE E MODELAÇÃO DE SOFTWARE
 
-Projeto de Gestão de Transações Imobiliárias
+|Afirmo por minha honra que não recebi qualquer apoio não autorizado na realização deste trabalho prático. Afirmo igualmente que não copiei qualquer material de livro, artigo, documento web ou de qualquer outra fonte exceto onde a origem estiver expressamente citada. |
+| :- |
 
 HUGO SILVA – A16368
 
 HUGO POÇAS - A26339
 
-`  `PEDRO SILVA - A26342
-
-ENGENHARIA DE SISTEMAS INFORMÁTICOS (PÓS-LABORAL)
+PEDRO SILVA - A26342
 
 Dezembro de 2023
 
@@ -21,18 +20,6 @@ Dezembro de 2023
 II
 
 Licenciatura em Engenharia de Sistemas Informáticos (Pós-laboral)
-
-a16368, a26339 e a26342
-|Afirmo por minha honra que não recebi qualquer apoio não autorizado na realização deste trabalho prático. Afirmo igualmente que não copiei qualquer material de livro, artigo, documento web ou de qualquer outra fonte exceto onde a origem estiver expressamente citada. |
-| :- |
-
-Hugo Silva – a16368
-
-Hugo Poças - a26339
-
-`  `Pedro Silva - a26342
-
-
 
 **Índice**
 
