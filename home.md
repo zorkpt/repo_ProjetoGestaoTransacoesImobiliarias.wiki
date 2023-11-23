@@ -248,7 +248,8 @@ Assegurar que todas as transações sejam documentadas adequadamente, seguindo a
 
 <a name="_toc151487574"></a>**Figura 3 - Diagrama BPMN Processo de compra de imóveis**
 ## <a name="_toc151487558"></a>**Modelo de domínio:**
-### ![Diagrama de classes de domínio](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.005.png)<a name="_toc151487559"></a>**Diagrama de classes de domínio:**
+**Diagrama de classes de domínio:**
+### ![Diagrama de classes de domínio](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.005.png)<a name="_toc151487559"></a>
 <a name="_toc151487575"></a>**Figura 4 - Diagrama de classes de domínio**
 
 
