@@ -319,7 +319,6 @@ O Cliente não é um User mas sim uma classe que está diretamente ligada a um I
 |**RN14**|Avaliações de Clientes|Os clientes podem avaliar agentes imobiliários com base no serviço prestado, mas todas as avaliações devem ser moderadas antes de serem publicadas|Políticas organizacionais|
 |**RN15**|Limites de Preço|O sistema deve permitir a definição de um intervalo de preço mínimo e máximo para a pesquisa de imóveis|Procedimentos operacionais|
 
-**
 
 |**Nº da RN**|**Nome da RN**|**Descrição da RN**|**Origem da RN**|
 | :- | :- | :- | :- |
@@ -332,7 +331,7 @@ O Cliente não é um User mas sim uma classe que está diretamente ligada a um I
 |**RN22**|Verificação de Crédito para Compradores|Antes de concluir uma venda, o crédito do comprador deve ser verificado.|Restrições legais e políticas organizacionais|
 |**RN23**|Comissões para Agentes Imobiliários|As comissões para agentes imobiliários são calculadas com base numa percentagem fixa do valor de venda do imóvel|Políticas organizacionais|
 |**RN24**|Publicidade de Imóveis|Os imóveis que estão há mais tempo no sistema sem venda devem ser mais frequentemente promovidos em campanhas publicitárias|Políticas organizacionais|
-**
+
 
 
 |<a name="_hlk149660171"></a>**Nº da RN**|**Nome da RN**|**Descrição da RN**|**Origem da RN**|
@@ -358,7 +357,7 @@ O Cliente não é um User mas sim uma classe que está diretamente ligada a um I
 |**RNF07**|Acessibilidade|O sistema deve ser acessível e seguir as diretrizes para acessibilidade na web|Usabilidade|
 |**RNF08**|Logs de Auditoria|Todas as ações críticas realizadas no sistema devem ser registadas em logs de auditoria|Segurança|
 |**RNF09**|Interface Responsiva|O sistema deve ser responsivo e adaptar-se a diferentes tamanhos de ecrãs, incluindo dispositivos móveis|Usabilidade|
-**
+
 
 
 |**Nº do RNF**|**Nome do RNF**|**Descrição do RNF**|**Categoria do RNF**|
@@ -386,7 +385,6 @@ O Cliente não é um User mas sim uma classe que está diretamente ligada a um I
 |**PC08**|Acesso a Dados Sensíveis|O acesso a dados sensíveis, como informações financeiras dos clientes, é restrito a utilizadores autorizados. |
 |**PC09**|Horas de Trabalho|A equipa de desenvolvimento tem um número fixo de horas de trabalho por semana, limitando o tempo disponível para o projeto|
 
-**
 # <a name="_toc151487567"></a>**Sprint 04 - Planeamento inicial do projeto**
 ## <a name="_toc151487568"></a>**Arquitetura Técnica:**
 1. **Servidores**:
@@ -404,7 +402,6 @@ Por outro lado, C# destaca-se como uma linguagem versátil e potente, ideal para
 - ***Linguagens de Marcação e Estilo:***
 
   Para complementar, vamos explorar linguagens de marcação e estilo como HTML e CSS, que são fundamentais para o desenvolvimento web. HTML é a espinha dorsal de qualquer página web, enquanto CSS é essencial para o design. Essas linguagens serão utilizadas em conjunto com os frameworks JavaScript para criar user interfaces atraentes e responsivas.
-**
 
 
 1. **Bases de Dados**:
