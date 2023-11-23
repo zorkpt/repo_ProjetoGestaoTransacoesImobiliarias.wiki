@@ -123,7 +123,7 @@ Este projeto concentra-se em melhorar a forma como as pessoas compram e vendem c
 - Tornar as transações imobiliárias mais eficientes e menos dispendiosas, através do desenvolvimento de uma plataforma digital que ofereça orientação, reduza custos e facilite o acesso à informação para todas as partes envolvidas.
 - Promover a transparência e a segurança nas transações imobiliárias.
 - Maximizar o lucro da empresa.
-### **
+
 ### <a name="_toc151487549"></a>**Benefícios do projeto:**
 Ao alcançar os objetivos de negócio, o projeto trará os seguintes benefícios:
 
