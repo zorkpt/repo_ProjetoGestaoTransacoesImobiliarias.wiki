@@ -447,4 +447,4 @@ Por outro lado, C# destaca-se como uma linguagem versátil e potente, ideal para
 ![1ª Versão Diagrama de Classes](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.008.png)
 
 <a name="_toc151487578"></a>**Figura 7 - 1ª Versão Diagrama de Classes**
-Projeto de Gestão de Transações Imobiliárias	— 3
+Projeto de Gestão de Transações Imobiliárias
