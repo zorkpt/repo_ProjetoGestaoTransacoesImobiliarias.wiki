@@ -17,8 +17,6 @@ Dezembro de 2023
 
 ![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.001.png)
 
-II
-
 Licenciatura em Engenharia de Sistemas Informáticos (Pós-laboral)
 
 **Índice**
@@ -245,17 +243,17 @@ Documentos relevantes são coletados, armazenados e gerenciados de maneira segur
 
 Assegurar que todas as transações sejam documentadas adequadamente, seguindo as regulamentações e requisitos legais.
 ### <a name="_toc151487557"></a>**Modelação do diagrama BPMN dos PN's principais:**
-![](Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.003.png)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.003.png)
 
 <a name="_toc151487573"></a>**Figura 2 - Diagrama BPMN Processo de venda de imóveis**
 
 ![Uma imagem com captura de ecrã, texto, diagrama, file
 
-Descrição gerada automaticamente](Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.004.png)
+Descrição gerada automaticamente](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.004.png)
 
 <a name="_toc151487574"></a>**Figura 3 - Diagrama BPMN Processo de compra de imóveis**
 ## <a name="_toc151487558"></a>**Modelo de domínio:**
-### ![](Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.005.png)<a name="_toc151487559"></a>**Diagrama de classes de domínio:**
+### ![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.005.png)<a name="_toc151487559"></a>**Diagrama de classes de domínio:**
 <a name="_toc151487575"></a>**Figura 4 - Diagrama de classes de domínio**
 
 
@@ -278,7 +276,7 @@ O Cliente não é um User mas sim uma classe que está diretamente ligada a um I
 
 # <a name="_toc151487562"></a>**Sprint 03 - Definição dos requisitos**
 ## <a name="_toc151487563"></a>**Modelo de casos de uso (CdU):**
-![](Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.006.png)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.006.png)
 
 <a name="_toc151487576"></a>**Figura 5 - Diagrama de casos de uso**
 
@@ -425,7 +423,7 @@ Por outro lado, C# destaca-se como uma linguagem versátil e potente, ideal para
 1. **APIs**:
 - **REST**: Para projetar APIs web em C# que poderá fazer uma “ligação” à nossa plataforma web.
 ### <a name="_toc151487569"></a>**Representação gráfica da arquitetura:**
-![](Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.007.png)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.007.png)
 
 <a name="_toc151487577"></a>**Figura 6 - Representação gráfica da arquitetura**
 
@@ -456,7 +454,7 @@ Por outro lado, C# destaca-se como uma linguagem versátil e potente, ideal para
 # <a name="_toc151487571"></a>**1ª versão do diagrama de classes:**
 ![Uma imagem com texto, captura de ecrã, design
 
-Descrição gerada automaticamente](Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.008.png)
+Descrição gerada automaticamente](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.008.png)
 
 <a name="_toc151487578"></a>**Figura 7 - 1ª Versão Diagrama de Classes**
 Projeto de Gestão de Transações Imobiliárias	— 3
