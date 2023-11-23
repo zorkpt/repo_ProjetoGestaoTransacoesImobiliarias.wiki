@@ -63,5 +63,3 @@ Por outro lado, C# destaca-se como uma linguagem versátil e potente, ideal para
 Descrição gerada automaticamente](Aspose.Words.4be251c6-d766-45d5-950f-6cdd9f420b3c.002.png)
 
 <a name="_toc151487578"></a>**Figura 7 - 1ª Versão Diagrama de Classes**
-
-Projeto de Gestão de Transações Imobiliárias	— 3
