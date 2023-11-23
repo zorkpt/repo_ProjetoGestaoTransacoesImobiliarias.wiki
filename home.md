@@ -1,8 +1,7 @@
 # Projeto de Gestão de Transações Imobiliárias
+RELATÓRIO DO TRABALHO DA DISCIPLINA DE ANÁLISE E MODELAÇÃO DE SOFTWARE
 
 ![Banner](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Logotipo_Casa_Ideal-removebg-preview.png)
-
-RELATÓRIO DO TRABALHO DA DISCIPLINA DE ANÁLISE E MODELAÇÃO DE SOFTWARE
 
 |Afirmo por minha honra que não recebi qualquer apoio não autorizado na realização deste trabalho prático. Afirmo igualmente que não copiei qualquer material de livro, artigo, documento web ou de qualquer outra fonte exceto onde a origem estiver expressamente citada. |
 | :- |
@@ -14,8 +13,6 @@ HUGO POÇAS - A26339
 PEDRO SILVA - A26342
 
 Dezembro de 2023
-
-![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.001.png)
 
 Licenciatura em Engenharia de Sistemas Informáticos (Pós-laboral)
 
