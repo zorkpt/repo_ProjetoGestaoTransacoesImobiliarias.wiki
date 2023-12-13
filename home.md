@@ -171,7 +171,8 @@ Assegurar que todas as transações sejam documentadas adequadamente, seguindo a
 
 ## Modelo de domínio:
 
-### ![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.005.png)Diagrama de classes de domínio:
+### Diagrama de classes de domínio: 
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.005.png)
 
 **Figura 4 - Diagrama de classes de domínio**
 
