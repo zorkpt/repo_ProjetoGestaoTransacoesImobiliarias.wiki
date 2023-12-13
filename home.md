@@ -164,7 +164,7 @@ Tudo começa com o interesse de um cliente em comprar ou vender um imóvel. O cl
 
 ### Diagrama de contexto do sistema:
 
-![](RackMultipart20231213-1-smagon_html_967d6d828e1ec9cd.png)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.002.png)
 
 **Figura 1 - Diagrama de contexto do sistema**
 
