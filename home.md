@@ -269,17 +269,17 @@ Assegurar que todas as transações sejam documentadas adequadamente, seguindo a
 
 ### Modelação do diagrama BPMN dos PN's principais:
 
-![](RackMultipart20231213-1-smagon_html_33e7603c62724181.png)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.003.png)
 
 **Figura 2 - Diagrama BPMN Processo de venda de imóveis**
 
-![](RackMultipart20231213-1-smagon_html_81be79f9efe79139.png)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.004.png)
 
 **Figura 3 - Diagrama BPMN Processo de compra de imóveis**
 
 ## Modelo de domínio:
 
-### ![](RackMultipart20231213-1-smagon_html_2faca9f2028c9eb3.png)Diagrama de classes de domínio:
+### ![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.005.png)Diagrama de classes de domínio:
 
 **Figura 4 - Diagrama de classes de domínio**
 
@@ -307,7 +307,7 @@ O Cliente não é um User mas sim uma classe que está diretamente ligada a um I
 
 ## Modelo de casos de uso (CdU):
 
-![](RackMultipart20231213-1-smagon_html_a9abfb81823bbd67.png)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.006.png)
 
 **Figura 5 - Diagrama de casos de uso**
 
@@ -455,7 +455,7 @@ Para complementar, vamos explorar linguagens de marcação e estilo como HTML e 
 
 ### Representação gráfica da arquitetura:
 
-![](RackMultipart20231213-1-smagon_html_7c14a9a76667583a.png)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.007.png)
 
 **Figura 6 - Representação gráfica da arquitetura**
 
@@ -485,7 +485,7 @@ Para complementar, vamos explorar linguagens de marcação e estilo como HTML e 
 
 ## 1ª versão do diagrama de classes:
 
-![](RackMultipart20231213-1-smagon_html_f753968315fecd07.png)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Aspose.Words.1769a9c3-e257-45d7-992f-bea94ab0f8ef.008.png)
 
 **Figura 7 - 1ª Versão Diagrama de Classes**
 
@@ -500,19 +500,19 @@ Para complementar, vamos explorar linguagens de marcação e estilo como HTML e 
 
 Esta figura abaixo ilustra o método AddUser responsável por adicionar novos utilizadores ao sistema. O código apresentado demonstra a interação entre a interface de administração e o serviço de utilizadores, culminando na criação efetiva de um novo utilizador com atribuição de um nome de utilizador, palavra-passe e papel dentro do sistema.
 
-![](RackMultipart20231213-1-smagon_html_4e7d03713c4f7c1f.jpg)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Metodo%20adduser.jpeg)
 
 **Figura 8 - Método AddUser()**
 
 Aqui é demonstrado um teste de aceitação para o método AddUser. A captura de ecrã mostra a interface de linha de comando que permite aos administradores adicionar um novo utilizador e a subsequente confirmação de sucesso. A lista de todos os utilizadores, incluindo o recém-adicionado, valida que o método funciona conforme esperado.
 
-![](RackMultipart20231213-1-smagon_html_fbfac33a7bb93baa.png)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Testes%20aceita%C3%A7%C3%A3o%20metodo%20adduser.png)
 
 **Figura 9 - Teste de aceitação método AddUser()**
 
 ## Mockup para capturar os requisitos de interface:
 
-![](RackMultipart20231213-1-smagon_html_85a7153bb75cb8e7.png)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Mockups.png)
 
 **Figura 10 - 1ª Versão Mockup Plataforma Gestão Transações Imobiliárias**
 
@@ -523,11 +523,11 @@ Aqui é demonstrado um teste de aceitação para o método AddUser. A captura de
 
 Os diagramas de estados abaixo ilustrados mostram uma ligação entre eles, ou seja, o diagrama de estados de uma proposta mostra que se eventualmente a mesma for aceite pelo cliente comprador então inicia o contrato.
 
-![](RackMultipart20231213-1-smagon_html_129315046a3d91c7.jpg)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/DiagramaEstado%20-%20Proposta.jpeg)
 
 **Figura 11 - Diagrama de estados - Proposta**
 
-![](RackMultipart20231213-1-smagon_html_af69b601090f56f4.jpg)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Diagrama%20de%20estados%20-%20Contrato.jpeg)
 
 **Figura 12 - Diagrama de estados - Contrato**
 
@@ -539,7 +539,7 @@ Este diagrama de sequência representa as etapas inerentes ao processo de efetua
 
 O procedimento inicia-se com a preparação da documentação necessária pelo agente, seguida pela confirmação dessa mesma preparação. Subsequentemente, o cliente comprador efetua o pagamento da propriedade, o qual é depois confirmado ao cliente vendedor. Uma vez que o pagamento é confirmado pelo sistema, o cliente vendedor indica que a propriedade foi paga, o que possibilita a assinatura do contrato de venda. O processo culmina com a confirmação de que o contrato foi devidamente assinado por todas as entidades envolvidas, concluindo a transação de compra e venda do imóvel. Este fluxograma assegura que todos os passos necessários são seguidos e devidamente documentados.
 
-![](RackMultipart20231213-1-smagon_html_f4813bf66699a84b.jpg)
+![](https://github.com/zorkpt/repo_ProjetoGestaoTransacoesImobiliarias/blob/main/img/Diagrama%20de%20sequencia%20-%20UC08.jpeg)
 
 **Figura 13 - Diagrama de Sequência do UC08 - Efetuar negócio do imóvel**
 
